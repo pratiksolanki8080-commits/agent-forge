@@ -1,0 +1,13 @@
+name: write-tests
+version: 0.1.0
+description: Generate focused, high-value tests that lock behavior without over-specifying
+license: MIT
+
+triggers:
+  - "write tests"
+  - "add tests"
+  - "/test"
+
+tags:
+  - testing
+  - quality

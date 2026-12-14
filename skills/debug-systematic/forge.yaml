@@ -1,0 +1,13 @@
+name: debug-systematic
+version: 0.1.0
+description: Structured debugging protocol that forces evidence over guessing
+license: MIT
+
+triggers:
+  - "debug this"
+  - "help me debug"
+  - "/debug"
+
+tags:
+  - debugging
+  - engineering

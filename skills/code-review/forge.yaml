@@ -1,0 +1,15 @@
+name: code-review
+version: 0.1.0
+description: Strict senior-level code review focused on correctness, simplicity, and future risk
+license: MIT
+
+triggers:
+  - "review this"
+  - "code review"
+  - "/review"
+  - "please review"
+
+tags:
+  - code-quality
+  - review
+  - engineering
